@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Foto do pet">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBEED4"/>
+      <stop offset="1" stop-color="#F3CE96"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8B269"/>
+      <stop offset="1" stop-color="#D89A4E"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="330" cy="70" r="110" fill="#F7DFAE" opacity="0.55"/>
+  <circle cx="60" cy="340" r="130" fill="#F7DFAE" opacity="0.45"/>
+
+  <path d="M120 150 C92 108 100 62 130 54 C160 46 184 78 190 118 Z" fill="#C08A47"/>
+  <path d="M280 150 C308 108 300 62 270 54 C240 46 216 78 210 118 Z" fill="#C08A47"/>
+  <path d="M126 142 C106 112 112 80 132 74 C152 68 168 90 172 116 Z" fill="#8F5A28"/>
+  <path d="M274 142 C294 112 288 80 268 74 C248 68 232 90 228 116 Z" fill="#8F5A28"/>
+
+  <ellipse cx="200" cy="196" rx="98" ry="90" fill="url(#fur)"/>
+  <ellipse cx="200" cy="236" rx="56" ry="44" fill="#F6DCA9"/>
+  <ellipse cx="164" cy="182" rx="11" ry="13" fill="#3B2B20"/>
+  <ellipse cx="236" cy="182" rx="11" ry="13" fill="#3B2B20"/>
+  <circle cx="167.5" cy="178" r="3.4" fill="#fff"/>
+  <circle cx="239.5" cy="178" r="3.4" fill="#fff"/>
+  <path d="M194 166 C198 162 202 162 206 166" stroke="#8F5A28" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <ellipse cx="200" cy="222" rx="15" ry="11.5" fill="#3B2B20"/>
+  <path d="M200 233 L200 246 M200 246 C188 258 176 250 174 242 M200 246 C212 258 224 250 226 242"
+        stroke="#3B2B20" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+
+  <rect x="128" y="304" width="144" height="30" rx="14" fill="#1F2937"/>
+  <circle cx="200" cy="342" r="17" fill="#E8C56A"/>
+  <circle cx="200" cy="342" r="10.5" fill="#FBEBc4"/>
+  <text x="200" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7C5A18">PT</text>
+</svg>

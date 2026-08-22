@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    Inter, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+
+  --color-coral-50: #fef2f1;
+  --color-coral-100: #fde4e2;
+  --color-coral-200: #fbccc8;
+  --color-coral-300: #f7a69f;
+  --color-coral-400: #f2796e;
+  --color-coral-500: #e8564a;
+  --color-coral-600: #d63e32;
+  --color-coral-700: #b53126;
+  --color-coral-800: #962c23;
+  --color-coral-900: #7c2921;
+
+  --color-navy-800: #1e293b;
+  --color-navy-900: #111827;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  @apply bg-stone-50 text-stone-900 antialiased;
+}
+
+.card {
+  @apply rounded-2xl border border-stone-200/80 bg-white shadow-sm;
+}
+
+.label {
+  @apply mb-1.5 block text-sm font-medium text-stone-600;
+}
+
+.input {
+  @apply w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 text-[15px] text-stone-900 outline-none transition placeholder:text-stone-400 focus:border-coral-400 focus:ring-4 focus:ring-coral-100 disabled:cursor-not-allowed disabled:bg-stone-100 disabled:text-stone-400;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-coral-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-coral-600 focus-visible:ring-4 focus-visible:ring-coral-200 active:bg-coral-700 disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border border-stone-300 bg-white px-4 py-2 text-sm font-medium text-stone-700 transition hover:border-stone-400 hover:bg-stone-50 disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.btn-danger {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border border-red-200 bg-white px-4 py-2 text-sm font-medium text-red-600 transition hover:bg-red-50 disabled:cursor-not-allowed disabled:opacity-60;
+}
